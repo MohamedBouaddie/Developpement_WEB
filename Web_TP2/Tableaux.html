@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TP2 - Tableaux</title>
+  <style>
+    table { border-collapse: collapse; margin: 10px 0 25px; }
+    th, td { border: 1px solid #333; padding: 8px 12px; text-align: center; }
+    th { background: #f2f2f2; }
+  </style>
+</head>
+<body>
+
+  <h1>TP2 : Les Tableaux</h1>
+
+  <!-- Exercice 1 -->
+  <h1>Exercice 1 : Table normale</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Produit</th>
+        <th>Quantité</th>
+        <th>Prix</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Clavier</td>
+        <td>5</td>
+        <td>150 DH</td>
+      </tr>
+      <tr>
+        <td>Souris</td>
+        <td>10</td>
+        <td>80 DH</td>
+      </tr>
+      <tr>
+        <td>Casque</td>
+        <td>3</td>
+        <td>200 DH</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Exercice 2 -->
+  <h2>Exercice 2 : Fusion horizontale avec colspan</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Jour</th>
+        <th>Matin</th>
+        <th>Après-midi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Lundi</td>
+        <td>Cours SQL</td>
+        <td>TP HTML</td>
+      </tr>
+      <tr>
+        <td>Mardi</td>
+        <td colspan="2">Atelier HTML</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Exercice 3 -->
+  <h2>Exercice 3 : Fusion verticale avec rowspan</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Catégorie</th>
+        <th>Item</th>
+        <th>Détail</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2">Catégorie A</td>
+        <td>Item 1</td>
+        <td>Détail 1</td>
+      </tr>
+      <tr>
+        <td>Item 2</td>
+        <td>Détail 2</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Exercice 4 -->
+  <h2>Exercice 4 : Fusion mixte (colspan + rowspan)</h2>
+  <table>
+    <tbody>
+      <tr>
+        <!-- fusionne 2 colonnes et 2 lignes -->
+        <td rowspan="2" colspan="2">Cellule fusionnée<br>(2x2)</td>
+        <td>Libellé 1</td>
+      </tr>
+      <tr>
+        <td>Libellé 2</td>
+      </tr>
+      <tr>
+        <td>Cellule 1</td>
+        <td>Cellule 2</td>
+        <td>Cellule 3</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
